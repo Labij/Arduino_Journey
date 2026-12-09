@@ -19,3 +19,7 @@ This module covers fundamental microcontroller GPIO (General Purpose Input/Outpu
 ### 4. [04-pushbutton-led-control](./04-pushbutton-led-control)
 - **Concepts**: Digital input reading with `digitalRead()`, internal pull-up configuration (`INPUT_PULLUP`), active-low button logic, conditional LED control.
 - **Hardware**: Arduino Pin 2 (Pushbutton to GND), Pin 12 (Red LED + series resistor).
+
+### 5. [05-traffic-light-controller-v2](./05-traffic-light-controller-v2)
+- **Concepts**: Combining `INPUT_PULLUP` button triggers with sequential traffic light states, minimum green threshold timing, default idle state handling.
+- **Hardware**: Arduino Pin 2 (Pushbutton to GND), Pins 4 (Red), 5 (Yellow), 6 (Green), series resistors, common ground rail.
